@@ -19,12 +19,6 @@
 - 💻 Web制作・フロントエンド
 - 📷 写真
 
-<!-- DISCORD_AVATAR_START -->
-<p align="center">
-  <img src="https://cdn.discordapp.com/avatars/1498667817481011301/3bdac5599ace910e4bb470279c41de8d.png?size=256" width="100" height="100" alt="Discord profile avatar">
-</p>
-<!-- DISCORD_AVATAR_END -->
-
 ## Interests
 
 | Technology | Design | Creative |
