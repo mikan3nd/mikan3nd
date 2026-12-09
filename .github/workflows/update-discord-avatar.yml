@@ -28,7 +28,7 @@ jobs:
           const https = require('https');
 
           const userId = process.env.DISCORD_USER_ID;
-          https.get(`https://api.lanyard.rest/v1/users/${userId}`, response => {
+          https.get(\`https://api.lanyard.rest/v1/users/\${userId}\`, response => {
             let body = '';
             response.on('data', chunk => body += chunk);
             response.on('end', () => {
@@ -40,12 +40,12 @@ jobs:
               let avatarUrl;
               if (user.avatar) {
                 const ext = user.avatar.startsWith('a_') ? 'gif' : 'png';
-                avatarUrl = `https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}.${ext}?size=256`;
+                avatarUrl = \`https://cdn.discordapp.com/avatars/\${user.id}/\${user.avatar}.\${ext}?size=256\`;
               } else {
                 const index = user.discriminator && user.discriminator !== '0'
                   ? Number(user.discriminator) % 5
                   : Number((BigInt(user.id) >> 22n) % 6n);
-                avatarUrl = `https://cdn.discordapp.com/embed/avatars/${index}.png`;
+                avatarUrl = \`https://cdn.discordapp.com/embed/avatars/\${index}.png\`;
               }
 
               const readme = fs.readFileSync('README.md', 'utf8');
@@ -54,7 +54,7 @@ jobs:
               if (!readme.includes(start) || !readme.includes(end)) throw new Error('Avatar markers missing from README');
               const updated = readme.replace(
                 new RegExp(start + '[\\s\\S]*?' + end),
-                start + '\\n<img src="' + avatarUrl + '" width="120" height="120" alt="Discord avatar">\\n' + end
+                start + '\n<img src="' + avatarUrl + '" width="120" height="120" alt="Discord avatar">\n' + end
               );
               fs.writeFileSync('README.md', updated);
             });
