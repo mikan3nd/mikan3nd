@@ -1,0 +1,74 @@
+name: Update Discord Avatar
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "README.md"
+      - ".github/workflows/update-discord-avatar.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-avatar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Update avatar from Lanyard API
+        env:
+          DISCORD_USER_ID: "1498667817481011301"
+        run: |
+          node <<'NODE'
+          const fs = require('fs');
+          const https = require('https');
+
+          const userId = process.env.DISCORD_USER_ID;
+          https.get(`https://api.lanyard.rest/v1/users/${userId}`, response => {
+            let body = '';
+            response.on('data', chunk => body += chunk);
+            response.on('end', () => {
+              if (response.statusCode !== 200) throw new Error('Lanyard HTTP ' + response.statusCode);
+              const json = JSON.parse(body);
+              if (!json.success || !json.data?.discord_user) throw new Error('Lanyard returned no Discord user');
+
+              const user = json.data.discord_user;
+              let avatarUrl;
+              if (user.avatar) {
+                const ext = user.avatar.startsWith('a_') ? 'gif' : 'png';
+                avatarUrl = `https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}.${ext}?size=256`;
+              } else {
+                const index = user.discriminator && user.discriminator !== '0'
+                  ? Number(user.discriminator) % 5
+                  : Number((BigInt(user.id) >> 22n) % 6n);
+                avatarUrl = `https://cdn.discordapp.com/embed/avatars/${index}.png`;
+              }
+
+              const readme = fs.readFileSync('README.md', 'utf8');
+              const start = '<!-- DISCORD_AVATAR_START -->';
+              const end = '<!-- DISCORD_AVATAR_END -->';
+              if (!readme.includes(start) || !readme.includes(end)) throw new Error('Avatar markers missing from README');
+              const updated = readme.replace(
+                new RegExp(start + '[\\s\\S]*?' + end),
+                start + '\\n<img src="' + avatarUrl + '" width="120" height="120" alt="Discord avatar">\\n' + end
+              );
+              fs.writeFileSync('README.md', updated);
+            });
+          }).on('error', error => { throw error; });
+          NODE
+
+      - name: Commit updated avatar
+        run: |
+          if git diff --quiet; then
+            echo "Avatar is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update Discord avatar from Lanyard"
+          git push
