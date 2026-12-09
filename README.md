@@ -1,19 +1,15 @@
-# こんにちは、みかんです！
+# こんにちは、みかんです！ 🍊
 
 スマートフォンやWebサイトのUIデザイン、Web制作に興味があります。
-使いやすさや見た目を考えながら、個人でWebサイトを制作・運営しています。
+使いやすさと見た目の両方を大切にしながら、個人でWebサイトを制作・運営しています。
 
 ---
 
 ## About Me
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/embed/avatars/0.png" width="120" height="120" alt="Discord avatar">
-  <br>
-  <sub>Discord avatar · Lanyard API</sub>
+  <img src="https://cdn.discordapp.com/avatars/1498667817481011301/3bdac5599ace910e4bb470279c41de8d.png?size=256" width="100" height="100" alt="Discord profile avatar">
 </p>
-<!-- DISCORD_AVATAR_START -->\n<img src="https://cdn.discordapp.com/avatars/1498667817481011301/3bdac5599ace910e4bb470279c41de8d.png?size=256" width="120" height="120" alt="Discord avatar">\n<!-- DISCORD_AVATAR_END -->
-
 
 - 🇯🇵 Japan
 - 📱 スマートフォン・モバイルOS
@@ -21,41 +17,23 @@
 - 💻 Web制作・フロントエンド
 - 📷 写真
 
-## What I'm interested in
+<!-- DISCORD_AVATAR_START -->
+<!-- DISCORD_AVATAR_END -->
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>Technology</h3>
-      Smartphones<br>
-      Mobile OS<br>
-      Web Technology
-    </td>
-    <td width="33%" align="center">
-      <h3>Design</h3>
-      UI / UX<br>
-      Accessibility<br>
-      Web Design
-    </td>
-    <td width="33%" align="center">
-      <h3>Creative</h3>
-      Photography<br>
-      Personal Projects<br>
-      Web Development
-    </td>
-  </tr>
-</table>
+## Interests
+
+| Technology | Design | Creative |
+|:--:|:--:|:--:|
+| Smartphones | UI / UX | Photography |
+| Mobile OS | Accessibility | Personal Projects |
+| Web Technology | Web Design | Web Development |
 
 ## My Website
 
-<a href="https://mikan3nd.pages.dev/">
-  <img src="https://img.shields.io/badge/Website-mikan3nd.pages.dev-2f80ed?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Website">
-</a>
+[![Website](https://img.shields.io/badge/Website-mikan3nd.pages.dev-2f80ed?style=for-the-badge&logo=cloudflare&logoColor=white)](https://mikan3nd.pages.dev/)
 
 個人サイトでは、プロフィール・ブログ・お知らせ・写真ギャラリーなどを公開しています。
 
 ---
 
-<p align="center">
-  Thanks for visiting my profile! 🍊
-</p>
+<p align="center">Thanks for visiting my profile! 🍊</p>
