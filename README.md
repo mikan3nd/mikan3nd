@@ -7,6 +7,15 @@
 
 ## About Me
 
+<p align="center">
+  <img src="https://cdn.discordapp.com/embed/avatars/0.png" width="120" height="120" alt="Discord avatar">
+  <br>
+  <sub>Discord avatar · Lanyard API</sub>
+</p>
+<!-- DISCORD_AVATAR_START -->
+<!-- DISCORD_AVATAR_END -->
+
+
 - 🇯🇵 Japan
 - 📱 スマートフォン・モバイルOS
 - 🎨 Webデザイン / UI・UX
