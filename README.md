@@ -12,8 +12,7 @@
   <br>
   <sub>Discord avatar · Lanyard API</sub>
 </p>
-<!-- DISCORD_AVATAR_START -->
-<!-- DISCORD_AVATAR_END -->
+<!-- DISCORD_AVATAR_START -->\n<img src="https://cdn.discordapp.com/avatars/1498667817481011301/3bdac5599ace910e4bb470279c41de8d.png?size=256" width="120" height="120" alt="Discord avatar">\n<!-- DISCORD_AVATAR_END -->
 
 
 - 🇯🇵 Japan
