@@ -9,9 +9,8 @@
 - 🇯🇵 Japan
 
 
-## Interests
 
-| 
+
 
 ## My Website
 
