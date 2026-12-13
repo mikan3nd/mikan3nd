@@ -11,11 +11,7 @@
 
 ## Interests
 
-| Technology | Design | Creative |
-|:--:|:--:|:--:|
-| Smartphones | UI / UX | Photography |
-| Mobile OS | Accessibility | Personal Projects |
-| Web Technology | Web Design | Web Development |
+| 
 
 ## My Website
 
