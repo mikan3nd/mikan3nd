@@ -4,7 +4,7 @@
 
 **開発を最近練習しています**
 
-[![Website](https://shields.io)](https://pages.dev)
+[![Website](https://img.shields.io/badge/Website-mikan3nd.pages.dev-2f80ed?style=for-the-badge&logo=cloudflare&logoColor=white)](https://mikan3nd.pages.dev/)
 
 </div>
 
