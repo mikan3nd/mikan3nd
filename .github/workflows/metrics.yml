@@ -1,0 +1,24 @@
+name: GitHub Metrics
+
+on:
+  # 毎日自動更新する設定
+  schedule: [{cron: "0 0 * * *"}]
+  # 手動で今すぐ実行するための設定
+  workflow_dispatch:
+  push: {branches: ["master", "main"]}
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: mikan3nd
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Tokyo
+          plugin_languages: yes
+          plugin_languages_limit: 8
